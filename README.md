@@ -19,7 +19,7 @@ Projects
  - Sistema de Login (API) ......... Java, Spring Boot
 
 Contact
- Email: ..................... gabrielpiresnasc@gmail.com
+ Email: ..................... dev.gabrielnasc@gmail.com
  GitHub: ..................... https://github.com/GabrielPNasc
  LinkedIn: ................... https://www.linkedin.com/in/gabrielpnasc/
 ```
