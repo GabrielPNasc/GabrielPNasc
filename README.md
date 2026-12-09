@@ -27,4 +27,3 @@ linkedin   linkedin.com/in/gabrielpnasc
 portfolio  gabrielnasc.vercel.app
 ```
 
-[portfolio](https://gabrielnasc.vercel.app/) · [registro de gastos](https://github.com/GabrielPNasc/Registro-de-Gastos) · [qr code](https://github.com/GabrielPNasc/Gerador-de-QRCode) · [detecção de movimento](https://github.com/GabrielPNasc/Sistema-de-Detectacao-de-movimento) · [email](mailto:dev.gabrielnasc@gmail.com)
